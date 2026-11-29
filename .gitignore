@@ -1,3 +1,4 @@
 btmp-contador
 genera
-*.o
+*.obtmp
+generar-prueba
